@@ -1,0 +1,5 @@
+# Per-character and per-install files the addon writes while you play
+ki_*.lua
+lights_*.lua
+*_settings.lua
+abyhub_empyrean.lua
